@@ -1,0 +1,29 @@
+[
+    {
+        "titular": "001",
+        "agencia": "dklmk",
+        "numero": "8628-8",
+        "cpf": "9086478",
+        "saldo": 0,
+        "senha": 971065,
+        "chavepix": []
+    },
+    {
+        "titular": "002",
+        "agencia": "ewadno",
+        "numero": "1020-4",
+        "cpf": "432134567",
+        "saldo": 0,
+        "senha": 788330,
+        "chavepix": []
+    },
+    {
+        "titular": "003",
+        "agencia": "oihl\u00e7kio",
+        "numero": "9999-9",
+        "cpf": "09821367",
+        "saldo": 0,
+        "senha": 686510,
+        "chavepix": []
+    }
+]
